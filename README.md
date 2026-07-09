@@ -15,12 +15,12 @@
 
 ### 🚀 About me
 
-- 🧭 **Partner Solution Architect** on Microsoft's EMEA team, helping partners design and ship reliable, secure, and cost-efficient **Agentic AI** architectures.
-- 🤖 Driving **GitHub-driven SDLC modernization** across the partner ecosystem — modern developer workflows, automation, and **GitHub Copilot**.
-- 📊 Previously spent 3.5 years as a **Data Analytics Cloud Solution Architect** (Microsoft Fabric, Azure Databricks, Synapse, Data Factory, Power BI).
-- 🎤 I deliver executive briefings and hands-on technical workshops — translating AI into clear business value.
-- 🌍 Greek from Thessaloniki, Munich by choice. Communications Lead of the **Mosaic Inclusion Network** at Microsoft Germany.
-- 🗣️ Languages: Greek · English · German
+- **Partner Solution Architect** on Microsoft's EMEA team, helping partners design and ship reliable, secure, and cost-efficient **Agentic AI** architectures.
+- Driving **GitHub-driven SDLC modernization** across the partner ecosystem — modern developer workflows, automation, and **GitHub Copilot**.
+- Previously spent 3.5 years as a **Data Analytics Cloud Solution Architect** (Microsoft Fabric, Azure Databricks, Synapse, Data Factory, Power BI).
+- I deliver executive briefings and hands-on technical workshops — translating AI into clear business value.
+- Greek from Thessaloniki, Munich by choice. Communications Lead of the **Mosaic Inclusion Network** at Microsoft Germany.
+- Languages: Greek · English · German
 
 ---
 
@@ -50,15 +50,6 @@
 - 📝 [Make your life as an Azure Solution Architect easier with Draw.io MCP Server & VS Code](https://www.linkedin.com/pulse/make-your-life-azure-solution-architect-easier-drawio-pardali-lptef/)
 - 📝 [Unlocking the Power of Fabric Data Pipelines: A Guide for Power BI Users](https://community.fabric.microsoft.com/t5/Data-Factory-Community-Blog/Unlocking-the-Power-of-Fabric-Data-Pipelines-A-Guide-for-Power/ba-p/4309927)
 - 🎓 [Microsoft Learn Student Ambassador workshop content](https://github.com/ChristinaPa/Microsoft-Learn-Student-Ambassadors-Events)
-
----
-
-### 🌱 Beyond the code
-
-- 🏔️ Mountain-chaser — trekked to Everest Base Camp and stood on the Zugspitze. Most weekends you'll find me in the Bavarian Alps.
-- ✈️ 37 of 193 countries and counting.
-- 🤝 Volunteer teacher & train-the-trainer mentor at [ReDI School of Digital Integration](https://www.redi-school.org/), teaching AI Fundamentals to newcomers.
-- 💡 I love mentoring students and early-in-career folks breaking into cloud and AI.
 
 ---
 
