@@ -9,7 +9,6 @@
   <a href="https://christinapa.github.io/"><img src="https://img.shields.io/badge/Website-christinapa.github.io-2ea44f?style=for-the-badge&logo=astro&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/christine-pardali/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:xristinapar8@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ChristinaPa&style=for-the-badge&color=blueviolet" alt="Profile views"/>
 </p>
 
 ---
@@ -62,15 +61,6 @@
 - 📝 [Make your life as an Azure Solution Architect easier with Draw.io MCP Server & VS Code](https://www.linkedin.com/pulse/make-your-life-azure-solution-architect-easier-drawio-pardali-lptef/)
 - 📝 [Unlocking the Power of Fabric Data Pipelines: A Guide for Power BI Users](https://community.fabric.microsoft.com/t5/Data-Factory-Community-Blog/Unlocking-the-Power-of-Fabric-Data-Pipelines-A-Guide-for-Power/ba-p/4309927)
 - 🎓 [Microsoft Learn Student Ambassador workshop content](https://github.com/ChristinaPa/Microsoft-Learn-Student-Ambassadors-Events)
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChristinaPa&show_icons=true&hide_border=true&count_private=true&theme=default" alt="Christina's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristinaPa&layout=compact&hide_border=true&theme=default" alt="Top languages" height="165"/>
-</p>
 
 ---
 
