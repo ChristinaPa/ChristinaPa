@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://christinapa.github.io/"><img src="https://img.shields.io/badge/Website-christinapa.github.io-2ea44f?style=for-the-badge&logo=astro&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/christine-pardali/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:xristinapar8@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:xristinapar8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
