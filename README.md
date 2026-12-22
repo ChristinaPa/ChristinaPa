@@ -15,10 +15,10 @@
 
 ## 🚀 About me
 
-- **Partner Solution Architect** on Microsoft's EMEA team, helping partners design and ship reliable, secure, and cost-efficient **Agentic AI** architectures.
+- **Partner Solution Architect** on Microsoft's EMEA team since February 2026, helping partners design reliable, secure, and cost-efficient **Agentic AI** architectures and shape their cloud services offerings.
 - Driving **GitHub-driven SDLC modernization** across the partner ecosystem — modern developer workflows, automation, and **GitHub Copilot**.
-- Previously spent 3.5 years as a **Data Analytics Cloud Solution Architect** (Microsoft Fabric, Azure Databricks, Synapse, Data Factory, Power BI).
-- I deliver executive briefings and hands-on technical workshops — translating AI into clear business value.
+- Previously spent 3.5 years as a **Data Analytics Cloud Solution Architect** (Microsoft Fabric, Azure Databricks, Synapse, Data Factory, Power BI), running proofs of concept, architecture reviews, technical workshops, and data/AI migration projects.
+- Deliver executive briefings and hands-on workshops, translating AI technology into clear business value.
 - Greek from Thessaloniki, Munich by choice. Communications Lead of the **Mosaic Inclusion Network** at Microsoft Germany.
 - 🗣️ Greek · English · German
 
@@ -52,7 +52,9 @@
 
 ## 🏅 Certifications
 
-`Fabric Analytics Engineer` · `Azure Data Engineer` · `Azure AI Engineer` · `Azure / AI / Data Fundamentals` · `GitHub Foundations` · `GitHub Copilot` · `GitHub Actions` · `Databricks GenAI Fundamentals`
+**Associate:** `Azure AI Apps and Agents Developer` · `GitHub Agentic AI Developer` · `Fabric Analytics Engineer` · `Azure Data Engineer` · `Azure AI Engineer`
+
+**Fundamentals:** `Azure` · `Azure AI` · `Azure Data` · `Dynamics 365 Fundamentals (CRM)` · `Databricks Lakehouse` · `Databricks Generative AI` · `GitHub Foundations` · `GitHub Copilot` · `GitHub Actions`
 
 ---
 
@@ -60,7 +62,17 @@
 
 - 📝 [Make your life as an Azure Solution Architect easier with Draw.io MCP Server & VS Code](https://www.linkedin.com/pulse/make-your-life-azure-solution-architect-easier-drawio-pardali-lptef/)
 - 📝 [Unlocking the Power of Fabric Data Pipelines: A Guide for Power BI Users](https://community.fabric.microsoft.com/t5/Data-Factory-Community-Blog/Unlocking-the-Power-of-Fabric-Data-Pipelines-A-Guide-for-Power/ba-p/4309927)
+- 🎤 **From MCP to A2A** — DevFest Munich 2026 ([demo](https://github.com/ChristinaPa/DevFest-Munich-2026-A2A))
+- 🎤 **AI Landing Zones in Azure** — AI Infrastructure Summit 2026 ([repo](https://github.com/ChristinaPa/AI-Infrastructure-Summit-2026))
 - 🎓 [Microsoft Learn Student Ambassador workshop content](https://github.com/ChristinaPa/Microsoft-Learn-Student-Ambassadors-Events)
+
+---
+
+## 🌍 Community & inclusion
+
+- Communications Lead of the **Mosaic Inclusion Network** at Microsoft Germany, championing multicultural inclusion and representation.
+- Volunteer with **ReDI School of Digital Integration**: taught AI Fundamentals and mentored volunteer teachers through train-the-trainer sessions.
+- Former Microsoft Learn Student Ambassador, AIESEC volunteer, and ECESCON marketing manager.
 
 ---
 
